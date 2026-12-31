@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nashvhini Deva | Portfolio</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Jost:wght@300;400&display=swap" rel="stylesheet"><style>
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 75% 15%,#6d1030,#34061a 45%,#120207) fixed;color:#f8e9e4;font:300 18px/1.65 Jost,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;z-index:-1}
+header{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px;position:sticky;top:0;z-index:2;background:#1a040bcc;backdrop-filter:blur(12px);border-bottom:1px solid #d9b36c66}
+header a{color:#f8e9e4;text-decoration:none;padding:5px 14px;border:1px solid transparent;border-radius:30px;transition:.3s}
+header a:hover,header a[aria-current]{border-color:#d9b36c;background:#d9b36c22;box-shadow:0 0 18px #d9b36c55}
+main{max-width:1080px;margin:auto;padding:48px 6vw}
+h1,h2,h3{font-family:Cinzel,serif;line-height:1.15;margin:.3em 0;background:linear-gradient(100deg,#a9773a,#fff0c2,#c99a52,#fff0c2,#a9773a);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 7s linear infinite}
+h1{font-size:clamp(2.8rem,8vw,6rem)}h2{font-size:clamp(2rem,6vw,3.4rem)}h3{font-size:1.4rem}
+@keyframes foil{to{background-position:300%}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:48px;align-items:center}
+.arch{position:relative;max-width:380px;width:100%;margin:auto;padding:4px;border-radius:220px 220px 14px 14px;overflow:hidden;box-shadow:0 30px 80px #000a,0 0 50px #d9b36c33}
+.arch:before{content:"";position:absolute;inset:-60%;background:conic-gradient(#d9b36c,#4a0a1e,#fff0c2,#4a0a1e,#d9b36c);animation:spin 8s linear infinite}
+.arch img{position:relative;display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:216px 216px 11px 11px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:linear-gradient(145deg,#ffffff14,#ffffff05);border:1px solid #d9b36c55;border-radius:18px;padding:22px;transition:transform .2s,box-shadow .3s;animation:rise .8s both}
+.card:hover{box-shadow:0 20px 50px #000a,0 0 30px #d9b36c44}
+.card:nth-child(2){animation-delay:.12s}.card:nth-child(3){animation-delay:.24s}.card:nth-child(n+4){animation-delay:.36s}
+.card img{width:100%;height:200px;object-fit:contain;background:#0c0104;border-radius:10px}
+a{color:#f2cf8b}.btn,button{display:inline-block;font:400 1rem Jost,sans-serif;background:linear-gradient(100deg,#e6c27c,#b9873f);color:#2a0611;border:0;border-radius:30px;padding:11px 24px;margin:6px 8px 6px 0;text-decoration:none;cursor:pointer}
+dialog{position:fixed;top:12vh;z-index:3;max-height:68vh;overflow:auto;background:#2a0612;color:#f8e9e4;border:1px solid #d9b36c;border-radius:18px;max-width:760px;width:90%}dialog img{width:100%}
+:focus-visible{outline:3px solid #fff0c2;outline-offset:3px}
+.in{animation:rise .8s both}@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(8px)}}
+.curtain{position:fixed;top:0;bottom:0;width:51%;background:linear-gradient(90deg,#3d0718,#6d1030,#3d0718);z-index:9;pointer-events:none;animation:l 1.4s .7s forwards cubic-bezier(.7,0,.2,1)}.curtain+.curtain{right:0;animation-name:r}
+@keyframes l{to{transform:translateX(-100%);visibility:hidden}}@keyframes r{to{transform:translateX(100%);visibility:hidden}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.curtain,canvas{display:none}}
+#hero{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:24px;align-items:center}
+#hero h1{font-size:clamp(2.2rem,4vw,2.9rem)}
+.stage{padding:36px;background:radial-gradient(closest-side,#fff 20%,#f0c5cc88 60%,transparent)}
+.stage .arch{transition:transform .8s,box-shadow .8s}
+#hero.l .arch{transform:perspective(900px) translateX(-22px) rotateY(-16deg)}
+#hero.r .arch{transform:perspective(900px) translateX(22px) rotateY(16deg)}
+#hero.c .arch{transform:scale(1.07);box-shadow:0 0 90px #fff0c2aa}
+#msg{font:500 1.6rem Cinzel,serif;color:#fff0c2;text-align:center;min-height:3.4em}
+.hint:before{content:"\2194";display:inline-block;margin-right:10px;animation:sway 1.4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+.cue{display:block;text-align:center}
+@media(max-width:759px){#hero{grid-template-columns:1fr;text-align:center}.stage{order:-1;padding:12px}.hint{display:none}}
+.rose{position:fixed;top:-30px;z-index:3;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}
+main.a0{animation:p0 .9s both}main.a1{animation:p1 .8s both}main.a2{animation:p2 .8s both}main.a3{animation:p3 .9s both}main.a4{animation:p4 .8s both}main.a5{animation:p5 1s both}
+@keyframes p0{from{opacity:0;transform:scale(.85)}}
+@keyframes p1{from{opacity:0;transform:translateX(-100px)}}
+@keyframes p2{from{opacity:0;transform:translateY(120px)}}
+@keyframes p3{from{opacity:0;transform:perspective(1200px) rotateY(-70deg)}}
+@keyframes p4{from{opacity:0;transform:rotate(-6deg) scale(.8)}}
+@keyframes p5{from{clip-path:circle(0 at 50% 20%)}to{clip-path:circle(150% at 50% 20%)}}
+.arch .drape{position:absolute;z-index:1;top:0;bottom:0;width:50.5%;left:0;background:repeating-linear-gradient(90deg,#4a0a1e 0 14px,#8a1538 24px,#4a0a1e 34px);transition:transform 1.6s .4s}
+.arch .drape.d2{left:auto;right:0}
+.arch button{position:absolute;z-index:2;left:0;width:100%;top:48%;margin:0;padding:0;background:none;border-radius:0;transition:opacity .5s .5s}
+#ribbon svg{display:block;width:100%;overflow:visible}.rl,.rr{transition:transform .9s}.open .rl{transform:translate(-70px,110px) rotate(-18deg)}.open .rr{transform:translate(70px,110px) rotate(18deg)}
+.arch.open .d1{transform:translateX(-101%)}.arch.open .d2{transform:translateX(101%)}
+.arch.open button{opacity:0;pointer-events:none}
+main{padding-bottom:130px}
+#doll{position:fixed;left:0;bottom:2px;width:80px;z-index:4;pointer-events:none;filter:drop-shadow(0 0 6px #fff0c2aa)}
+#say{position:absolute;bottom:102%;left:0;width:max-content;max-width:190px;background:#fff8ee;color:#4a0a1e;font:400 15px/1.3 Jost,sans-serif;padding:8px 12px;border-radius:14px 14px 14px 2px}#doll.r #say{left:auto;right:0;border-radius:14px 14px 2px 14px}
+#doll svg{display:block;width:100%;overflow:visible}
+#doll .l1,#doll .l2{transform-origin:30px 72px}#doll .arm{transform-origin:40px 49px}
+#doll.walk .l1{animation:step .7s ease-in-out infinite alternate}#doll.walk .l2{animation:step .7s ease-in-out infinite alternate-reverse}
+#doll.run .l1{animation:step .18s infinite alternate}#doll.run .l2{animation:step .18s infinite alternate-reverse}
+#doll.run .arm{animation:step .18s infinite alternate}
+#doll.wave .arm{animation:wave .3s infinite alternate}
+@keyframes step{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
+@keyframes wave{from{transform:rotate(-120deg)}to{transform:rotate(-165deg)}}
+</style></head><body><div class="curtain"></div><div class="curtain"></div><canvas id="c" aria-hidden="true"></canvas><header id="nav"></header><main id="page"></main><dialog id="dlg"><div id="box"></div><form method="dialog"><button>Close</button></form></dialog><script>
+const R='https://raw.githubusercontent.com/NashDeva/NashvhiniDeva-Portfolio-/main/',MAIL='nashvhinideva08@gmail.com';
+const P=['Home','About','Education','Works','Qualities','Contact'];
+const C=a=>'<div class="cards">'+a.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')+'</div>';
+const W=[['GNS3 Networking Project','network.jpg','Network with VLANs and inter-VLAN routing.','<b>My role:</b> Member 2, VLAN configuration and inter-VLAN routing.<br><b>Tools:</b> GNS3, Cisco IOS, VMware/VirtualBox.<br><b>Features:</b> trunking, IP addressing, routing and connectivity testing.'],['Hospital Queue System','hospital.jpg','Organises patients by High, Medium and Low urgency.','<b>My role:</b> system developer: functions, queue management, database operations and priority sorting.<br><b>Tools:</b> C++, MySQL, XAMPP, Visual Studio.<br><b>Features:</b> registration, CRUD, waiting-time calculation and reports.'],['Health Monitoring Wireframe','Health.jpg','Mobile wireframe for a friendly health monitoring app.','<b>My role:</b> UI/UX designer: layout, features and navigation.<br><b>Tool:</b> Stitch AI.<br><b>Features:</b> screen navigation, information organisation and experience planning.']];
+const V=[
+`<div id="hero"><div class="in"><p>I’m</p><h1>Nashvhini<br>Deva</h1><p>Computer Science student specialising in Networking, UTeM</p><p class="hint">Move cursor to call me!</p></div><div class="stage"><div class="arch"><img src="${R}me.jpg" alt="Portrait of Nashvhini Deva"><i class="drape d1"></i><i class="drape d2"></i><button id="ribbon" aria-label="Cut the ribbon"><svg viewBox="0 0 300 130"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff0c2"/><stop offset=".5" stop-color="#d9a94f"/><stop offset="1" stop-color="#9c6b25"/></linearGradient></defs><g fill="url(#g)" stroke="#7a511b"><g class="rl"><path d="M0 40H150V64H0Z"/><path d="M148 50C105 5 70 25 82 55S125 75 148 56Z"/><path d="M144 58L100 112l20-4 8 16 24-62Z"/></g><g class="rr"><path d="M150 40H300V64H150Z"/><path d="M152 50C195 5 230 25 218 55S175 75 152 56Z"/><path d="M156 58l44 54-20-4-8 16-24-62Z"/></g><circle cx="150" cy="53" r="14"/></g><text x="150" y="22" text-anchor="middle" font-size="17" fill="#fff" stroke="#3d0718" stroke-width="4" paint-order="stroke">✂ Cut the ribbon</text></svg></button></div></div><p id="msg" aria-live="polite">Welcome to my portfolio</p></div><a class="cue btn" href="#3">Check out the portfolio</a>`,
+`<h2>About me</h2><p class="in">I am passionate about technology, exploring new ideas and developing digital solutions that solve real-world problems. I have gained experience in programming, networking, database management, system development and design.</p>`+C([['Minimalist design','Clean layouts with organised elements.'],['Modern tech themes','Futuristic designs with rich dark backgrounds.'],['UI/UX design','Interfaces that are easy to navigate.'],['Creative visuals','Typography, icons, animations and graphics.'],['Interactive websites','Smooth navigation and engaging features.']]),
+`<h2>Academic history</h2>`+C([['UTeM, 2025 to present','Bachelor of Computer Science (Computer Networking), Faculty of Information and Communication Technology (FTMK).'],['SMK Tinggi Kajang, 2023 to 2025','Sijil Tinggi Persekolahan Malaysia (STPM).'],['Achievements','Academic computer science and networking projects, with practical programming, database and network configuration experience.']]),
+`<h2>Selected works</h2><div class="cards">`+W.map((w,i)=>`<div class="card"><img src="${R+w[1]}" alt="${w[0]} screenshot"><h3>${w[0]}</h3><p>2026. ${w[2]}</p><button data-w="${i}">View project</button></div>`).join('')+'</div>',
+`<h2>Personal qualities</h2><p class="in">Motivated, responsible and adaptable.</p>`+C([['Problem-solving','I analyse problems and explore solutions.'],['Teamwork','I work with others towards shared goals.'],['Adaptability','I am willing to learn new technologies.'],['Time management','I organise tasks and meet deadlines.'],['Communication','I share ideas with team members.'],['Creativity','I explore new and practical ideas.']]),
+`<h2>Let’s connect</h2><p class="in">I am open to connecting with anyone interested in technology, networking and software development.</p><a class="btn" href="mailto:${MAIL}">Email me</a><a class="btn" href="https://github.com/NashDeva">Visit my GitHub</a><p>${MAIL}</p>`];
+let z='',T=[],cut=false;
+function show(){T.forEach(clearTimeout);z='';const i=V[+location.hash.slice(1)]?+location.hash.slice(1):0;nav.innerHTML=P.map((p,j)=>`<a href="#${j}" ${i==j?'aria-current="page"':''}>${p}</a>`).join('');page.innerHTML=V[i];page.className='';void page.offsetWidth;page.className='a'+i;if(cut&&!i)page.querySelector('.arch').classList.add('open');scrollTo(0,0)}
+const nav=document.getElementById('nav'),page=document.getElementById('page'),dlg=document.getElementById('dlg');
+onhashchange=show;show();
+onkeydown=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&P[e.key-1])location.hash=e.key-1};
+onclick=e=>{const w=W[e.target.dataset.w];if(w){document.getElementById('box').innerHTML=`<h3>${w[0]}</h3><img src="${R+w[1]}" alt=""><p>${w[3]}</p>`;dlg.show();document.getElementById('say').textContent='It’s good, right?'}};
+const zone=e=>{const h=document.getElementById('hero');if(!h){z='';return}if(innerWidth<760)return;const n=e.clientX<innerWidth/3?'l':e.clientX>innerWidth*2/3?'r':'c';if(n==z)return;z=n;T.forEach(clearTimeout);const m=document.getElementById('msg'),say=(t,d)=>T.push(setTimeout(()=>m.textContent=t,d));h.className=n;if(n=='c'){say('Hey, it’s you!',0);say('Hiiii!',900);say('Check out the portfolio',1800)}else{say(`Anyone here on the ${n=='l'?'left':'right'}?`,0);T.push(setTimeout(()=>{h.className='';m.textContent='Welcome to my portfolio'},2500))}};
+let mx=-999,my=-999;onpointermove=e=>{mx=e.clientX;my=e.clientY;zone(e);const k=e.target.closest('.card');document.querySelectorAll('.card').forEach(c=>c.style.transform='');if(k){const r=k.getBoundingClientRect();k.style.animation='none';k.style.transform=`perspective(700px) rotateX(${(.5-(my-r.top)/r.height)*7}deg) rotateY(${((mx-r.left)/r.width-.5)*7}deg)`}};
+const c=document.getElementById('c'),x=c.getContext('2d'),size=()=>{c.width=innerWidth;c.height=innerHeight};size();onresize=size;
+const N=[...Array(60)].map(()=>[Math.random()*innerWidth,Math.random()*innerHeight,Math.random()-.5,Math.random()-.5]);
+const line=(a,b,d,o)=>{if(d<130){x.strokeStyle=`rgba(230,194,124,${(1-d/130)*o})`;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}};
+(function f(){x.clearRect(0,0,c.width,c.height);N.forEach((n,i)=>{n[0]=(n[0]+n[2]*.6+c.width)%c.width;n[1]=(n[1]+n[3]*.6+c.height)%c.height;x.fillStyle='#e6c27c';x.fillRect(n[0],n[1],2,2);N.slice(i+1).forEach(m=>line(n,m,Math.hypot(n[0]-m[0],n[1]-m[1]),.3));line(n,[mx,my],Math.hypot(n[0]-mx,n[1]-my),.9)});requestAnimationFrame(f)})();
+for(let i=0;i<22;i++){const r=document.createElement('span');r.className='rose';r.textContent='🌹';r.setAttribute('aria-hidden','true');r.style.cssText=`left:${Math.random()*100}vw;font-size:${10+Math.random()*9}px;animation-duration:${7+Math.random()*8}s;animation-delay:-${Math.random()*15}s`;document.body.append(r)}
+</script><div id="doll" aria-hidden="true"><svg viewBox="0 0 60 100"><path d="M14 22Q13 3 30 3Q47 3 46 22C45 40 54 52 48 66Q42 68 39 60L38 36H22L20 56Q14 62 11 55C16 45 14 34 14 22Z" fill="#1d1215"/><g class="l1"><path d="M23 70h6l-1 24h-4z" fill="#1f1c20"/><path d="M22 93h7v4h-9z" fill="#0b0709"/></g><g class="l2"><path d="M31 70h6l-1 24h-4z" fill="#29252a"/><path d="M31 93h7l2 4h-9z" fill="#0b0709"/></g><path d="M27 37h6v10h-6z" fill="#c68e65"/><path d="M21 45Q30 42 39 45L36 60L41 74H19L24 60Z" fill="#242126"/><path d="M25 44h10l-5 15z" fill="#fff"/><path d="M28.5 46h3l1.5 9-3 4-3-4z" fill="#2b47a0"/><path d="M25 44l5 17 5-17" fill="none" stroke="#4a454d" stroke-width="2"/><circle cx="30" cy="65" r="1" fill="#d9b36c"/><path d="M22 46L14 67l4 2 7-17z" fill="#2f2b31"/><circle cx="15.5" cy="70" r="2.6" fill="#c68e65"/><g class="arm"><path d="M38 46l8 21-4 2-7-17z" fill="#2f2b31"/><circle cx="44.5" cy="70" r="2.8" fill="#c68e65"/></g><ellipse cx="30" cy="26" rx="13" ry="15" fill="#c68e65"/><path d="M16 28Q13 7 30 9Q47 7 44 28Q41 16 31 13Q25 21 16 28Z" fill="#1d1215"/><path d="M21 23q3-2 6 0M33 23q3-2 6 0" stroke="#2a1712" fill="none"/><ellipse cx="24.5" cy="27" rx="2.4" ry="2" fill="#2a1712"/><ellipse cx="35.5" cy="27" rx="2.4" ry="2" fill="#2a1712"/><path d="M22 26l-2-2M38 26l2-2" stroke="#1d1215"/><circle cx="25.3" cy="26.3" r=".7" fill="#fff"/><circle cx="36.3" cy="26.3" r=".7" fill="#fff"/><circle cx="21" cy="32" r="2.5" fill="#d9705f" opacity=".35"/><circle cx="39" cy="32" r="2.5" fill="#d9705f" opacity=".35"/><path d="M26 34q4-2 4 0q0-2 4 0q-4 5-8 0z" fill="#a8324f"/><circle cx="17" cy="32" r="1.3" fill="#f2cf8b"/><circle cx="43" cy="32" r="1.3" fill="#f2cf8b"/></svg><span id="say"></span></div>
+<script>
+const doll=document.getElementById('doll'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let dx=20,dir=1,run=0,hi=0,jump=0,from=null;
+const now=()=>performance.now(),at=()=>+location.hash.slice(1)||0;
+const talk=()=>document.getElementById('say').textContent=['Hi, welcome!','Let me tell you about me','I miss those days','Here are some of my works','I’m a fast learner','Let’s work together'][at()]||'Hi, welcome!';
+talk();
+addEventListener('hashchange',()=>{run=now()+1500;jump=0;dlg.close();talk()});
+addEventListener('click',e=>{if(e.target.closest('#ribbon')){const a=e.target.closest('.arch'),r=a.getBoundingClientRect();a.classList.add('open');cut=true;from={x:r.left+r.width/2-40,y:r.top+r.height*.7-innerHeight};jump=still?0:now()+1600;hi=jump+4500}if(e.target.closest('button,.btn'))hi=Math.max(hi,now()+1800);if(e.target.closest('dialog button'))talk()});
+setInterval(()=>hi=Math.max(hi,now()+1500),8000);
+(function d(){const t=now(),k=(t-jump)/1100,leap=jump&&k>=0&&k<1,m=leap?'wave':t<run?'run':t<hi?'wave':'walk';if(!still&&!leap){dx+=dir*(m=='run'?9:m=='walk'?.8:0);if(dx>innerWidth-90)dir=-1;if(dx<0)dir=1}let x=dx,y=0,z=1;if(leap){dx=Math.max(10,from.x-160);x=from.x+(dx-from.x)*k;y=from.y*(1-k)-160*Math.sin(Math.PI*k);z=.4+.6*k}doll.style.visibility=(!cut&&!at())||(jump&&k<0)?'hidden':'visible';doll.className=m+(x>innerWidth/2?' r':'');doll.style.transform=`translate(${x}px,${y}px) scale(${z})`;doll.firstChild.style.transform=m=='wave'?'none':`scaleX(${dir})`;requestAnimationFrame(d)})();
+</script></body></html>
